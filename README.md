@@ -1,5 +1,7 @@
 # Client Email Triage Agent
 
+[![Run project](https://github.com/mohit3199/client-email-triage-agent/actions/workflows/run.yml/badge.svg)](https://github.com/mohit3199/client-email-triage-agent/actions/workflows/run.yml)
+
 An AI agent that reads incoming client emails for a telecom anti-fraud and reporting team, then decides **category, priority, owning team and escalation**, checks live system status, and drafts a reply grounded in facts.
 
 > Emails, clients and system status in this repo are **fictional**, written for the demo.
