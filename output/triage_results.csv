@@ -1,0 +1,19 @@
+email_id,client,received,subject,category,priority,sentiment,team,escalate,sla_hours,respond_by,tools_used,summary
+E001,Kestrel Mobile,2026-12-01T07:42:00,URGENT: yesterday's DCB report missing,report_delay,P1,negative,Data Operations,True,1,2026-12-01T08:42,get_pipeline_status; get_sla,Kestrel Mobile: URGENT: yesterday's DCB report missing
+E002,HarbourTel,2026-12-01T09:15:00,Mismatch in subscription counts,data_discrepancy,P2,negative,Data Operations,False,4,2026-12-01T13:15,get_pipeline_status; get_sla,HarbourTel: Mismatch in subscription counts
+E003,Kestrel Mobile,2026-12-01T10:02:00,Suspicious spike from publisher PUB014,fraud_alert,P1,negative,Fraud Analytics,True,1,2026-12-01T11:02,get_sla,Kestrel Mobile: Suspicious spike from publisher PUB014
+E004,Savanna Connect,2026-12-01T11:30:00,Dashboard login not working,access_request,P3,neutral,Tech Operations,False,24,2026-12-02T11:30,get_sla,Savanna Connect: Dashboard login not working
+E005,HarbourTel,2026-12-01T12:05:00,Invoice query for November,billing,P2,neutral,Finance,False,4,2026-12-01T16:05,get_sla,HarbourTel: Invoice query for November
+E006,Kestrel Mobile,2026-12-01T13:20:00,Thanks for the quick fix,feedback,P3,positive,Account Manager,False,24,2026-12-02T13:20,get_sla,Kestrel Mobile: Thanks for the quick fix
+E007,Savanna Connect,2026-12-01T14:47:00,Alerts stopped since morning,system_outage,P1,negative,Tech Operations,True,1,2026-12-01T15:47,get_pipeline_status; get_sla,Savanna Connect: Alerts stopped since morning
+E008,HarbourTel,2026-12-01T15:10:00,Request: add refund rate to weekly report,feature_request,P3,neutral,Business Operations,False,24,2026-12-02T15:10,get_sla,HarbourTel: Request: add refund rate to weekly report
+E009,Savanna Connect,2026-12-02T08:05:00,Same device used by many numbers?,fraud_alert,P2,neutral,Fraud Analytics,False,4,2026-12-02T12:05,get_sla,Savanna Connect: Same device used by many numbers?
+E010,Kestrel Mobile,2026-12-02T09:40:00,Report numbers look wrong again,data_discrepancy,P1,angry,Data Operations,True,1,2026-12-02T10:40,get_pipeline_status; get_sla,Kestrel Mobile: Report numbers look wrong again
+E011,HarbourTel,2026-12-02T10:30:00,Meeting next week,meeting_request,P3,neutral,Account Manager,False,24,2026-12-03T10:30,get_sla,HarbourTel: Meeting next week
+E012,Savanna Connect,2026-12-02T11:55:00,API returning 500 errors,system_outage,P1,negative,Tech Operations,True,1,2026-12-02T12:55,get_pipeline_status; get_sla,Savanna Connect: API returning 500 errors
+E013,Kestrel Mobile,2026-12-02T13:00:00,Credit note for refunded transactions,billing,P2,neutral,Finance,False,4,2026-12-02T17:00,get_sla,Kestrel Mobile: Credit note for refunded transactions
+E014,HarbourTel,2026-12-02T16:20:00,Question on click-to-sub metric,how_to_question,P3,neutral,Business Operations,False,24,2026-12-03T16:20,get_faq; get_sla,HarbourTel: Question on click-to-sub metric
+E015,Kestrel Mobile,2026-12-03T06:50:00,Bot traffic from single IP,fraud_alert,P1,negative,Fraud Analytics,True,1,2026-12-03T07:50,get_sla,Kestrel Mobile: Bot traffic from single IP
+E016,Savanna Connect,2026-12-03T09:10:00,Data delayed by 3 hours,report_delay,P2,neutral,Data Operations,False,4,2026-12-03T13:10,get_pipeline_status; get_sla,Savanna Connect: Data delayed by 3 hours
+E017,HarbourTel,2026-12-03T12:45:00,New service onboarding,onboarding,P3,neutral,Business Operations,False,24,2026-12-04T12:45,get_faq; get_sla,HarbourTel: New service onboarding
+E018,HarbourTel,2026-12-03T15:30:00,Payment reminder received by mistake?,billing,P2,neutral,Finance,False,4,2026-12-03T19:30,get_sla,HarbourTel: Payment reminder received by mistake?

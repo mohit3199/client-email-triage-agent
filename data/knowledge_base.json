@@ -1,0 +1,26 @@
+{
+  "sla_hours": {"P1": 1, "P2": 4, "P3": 24},
+  "routing": {
+    "fraud_alert": "Fraud Analytics",
+    "data_discrepancy": "Data Operations",
+    "report_delay": "Data Operations",
+    "system_outage": "Tech Operations",
+    "access_request": "Tech Operations",
+    "billing": "Finance",
+    "feature_request": "Business Operations",
+    "meeting_request": "Account Manager",
+    "how_to_question": "Business Operations",
+    "onboarding": "Business Operations",
+    "feedback": "Account Manager"
+  },
+  "pipeline_status": {
+    "daily_report": {"status": "DELAYED", "note": "Upstream file from operator arrived late; rerun in progress.", "eta": "within 2 hours"},
+    "hourly_alerts": {"status": "DEGRADED", "note": "Alert mailer queue backed up since 06:00; engineering restarting service.", "eta": "within 1 hour"},
+    "reporting_api": {"status": "DOWN", "note": "API returning 500 after a deployment; rollback started.", "eta": "within 1 hour"},
+    "hourly_data": {"status": "DELAYED", "note": "Ingestion lag of about 3 hours due to a large backfill.", "eta": "within 3 hours"}
+  },
+  "faq": {
+    "click_to_sub": "Click-to-sub time is the seconds between the ad click and the confirmed subscription. Genuine users usually take 10+ seconds to read and confirm; under 2 seconds usually means the click was injected by software.",
+    "onboarding": "To start monitoring a new service we need the service ID, price point, operator, launch date and the list of publishers who will drive traffic."
+  }
+}
