@@ -18,10 +18,13 @@ jobs:
         run: python -m pytest tests -v
       - name: Triage sample emails
         run: python triage_agent.py
+      - name: Build web dashboard
+        run: python build_dashboard.py
       - name: Save outputs
         uses: actions/upload-artifact@v4
         with:
           name: outputs
           path: |
             output/
+            docs/
             logs/
